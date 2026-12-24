@@ -199,6 +199,9 @@
   .status-error {
     @apply bg-destructive/10 text-destructive;
   }
+  .gradient-eco {
+    background: linear-gradient(135deg, oklch(0.55 0.14 150) 0%, oklch(0.42 0.12 155) 100%);
+  }
   .gradient-sage {
     background: linear-gradient(135deg, oklch(0.72 0.09 135) 0%, oklch(0.62 0.10 140) 100%);
   }
