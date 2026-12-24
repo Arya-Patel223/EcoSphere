@@ -89,7 +89,7 @@ export function UnifiedDataProvider({ children }: { children: ReactNode }) {
         supabase.from('challenges').select('*, categories(name)').eq('organization_id', ORG_ID).order('created_at', { ascending: false }),
         supabase.from('challenge_participations').select('*, challenges(title,xp), profiles(full_name)').eq('organization_id', ORG_ID).order('created_at', { ascending: false }),
         supabase.from('csr_activities').select('*, categories(name), departments(name)').eq('organization_id', ORG_ID).order('created_at', { ascending: false }),
-        supabase.from('employee_participations').select('*, csr_activities(title), profiles(full_name)').eq('organization_id', ORG_ID).order('created_at', { ascending: false }),
+        supabase.from('employee_participations').select('*, csr_activities(title), profiles!employee_participations_employee_id_fkey(full_name)').eq('organization_id', ORG_ID).order('created_at', { ascending: false }),
         supabase.from('rewards').select('*').eq('organization_id', ORG_ID).order('points_required'),
         supabase.from('reward_redemptions').select('*, rewards(name), profiles(full_name)').eq('organization_id', ORG_ID).order('redeemed_at', { ascending: false }),
         supabase.from('badges').select('*').eq('organization_id', ORG_ID).order('name'),
