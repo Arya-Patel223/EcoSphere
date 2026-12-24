@@ -89,7 +89,7 @@ export function ChatMessageItem({ message, onFollowUp, isLast }: ChatMessageItem
           <div className="mt-1.5 flex items-center gap-2">
             <div className="flex items-center gap-1.5">
               <Gauge className="h-3 w-3 text-muted-foreground" />
-              <span className="text-[10px] text-muted-foreground">Confidence</span>
+              <span className="text-xs text-muted-foreground">Confidence</span>
               <div className="flex items-center gap-1">
                 <div className="h-1.5 w-12 rounded-full bg-muted overflow-hidden">
                   <div
@@ -100,14 +100,14 @@ export function ChatMessageItem({ message, onFollowUp, isLast }: ChatMessageItem
                     style={{ width: `${message.confidence}%` }}
                   />
                 </div>
-                <span className="text-[10px] font-semibold text-muted-foreground">{message.confidence}%</span>
+                <span className="text-xs font-semibold text-muted-foreground">{message.confidence}%</span>
               </div>
               {message.confidence < 50 && (
-                <span className="text-[10px] text-muted-foreground/70">· Some data unavailable</span>
+                <span className="text-xs text-muted-foreground/70">· Some data unavailable</span>
               )}
             </div>
             {message.page && (
-              <span className="text-[10px] text-muted-foreground/50">· Context: {message.page}</span>
+              <span className="text-xs text-muted-foreground/50">· Context: {message.page}</span>
             )}
           </div>
         )}
@@ -121,7 +121,7 @@ export function ChatMessageItem({ message, onFollowUp, isLast }: ChatMessageItem
                 <button
                   key={action.label}
                   onClick={() => handleAction(action)}
-                  className="group flex items-center gap-1.5 rounded-lg border border-primary/20 bg-primary/5 px-2.5 py-1.5 text-[11px] font-medium text-primary hover:bg-primary/10 hover:border-primary/30 transition-all"
+                  className="group flex items-center gap-1.5 rounded-lg border border-primary/20 bg-primary/5 px-2.5 py-1.5 text-xs font-medium text-primary hover:bg-primary/10 hover:border-primary/30 transition-all"
                 >
                   <Icon className="h-3 w-3" />
                   {action.label}
@@ -137,7 +137,7 @@ export function ChatMessageItem({ message, onFollowUp, isLast }: ChatMessageItem
           <div className="mt-2">
             <div className="flex items-center gap-1 mb-1.5">
               <Sparkles className="h-3 w-3 text-primary/60" />
-              <span className="text-[10px] font-medium uppercase tracking-wider text-muted-foreground">Suggested follow-ups</span>
+              <span className="text-xs font-medium uppercase tracking-wider text-muted-foreground">Suggested follow-ups</span>
             </div>
             <div className="flex flex-wrap gap-1.5">
               {followUps.map((s) => (

@@ -58,13 +58,13 @@ export function PageSummary({ page }: { page: string }) {
           </div>
           <div className="text-left">
             <p className="text-sm font-semibold text-foreground">AI Summary</p>
-            <p className="text-[11px] text-muted-foreground">Auto-generated page insights</p>
+            <p className="text-xs text-muted-foreground">Auto-generated page insights</p>
           </div>
         </div>
         <div className="flex items-center gap-2">
           {loading && <Loader2 className="h-3.5 w-3.5 animate-spin text-primary" />}
           {!loading && !summary && (
-            <span className="text-[11px] text-primary font-medium">Generate</span>
+            <span className="text-xs text-primary font-medium">Generate</span>
           )}
           {summary && (
             <ChevronDown className={cn('h-4 w-4 text-muted-foreground transition-transform', open && 'rotate-180')} />

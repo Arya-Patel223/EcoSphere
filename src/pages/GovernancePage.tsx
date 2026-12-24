@@ -242,7 +242,7 @@ export default function GovernancePage() {
           <TabsTrigger value="compliance">
             Compliance Issues
             {openIssues > 0 && (
-              <span className="ml-1.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-destructive px-1 text-[10px] text-white">
+              <span className="ml-1.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-destructive px-1 text-xs text-white">
                 {openIssues}
               </span>
             )}

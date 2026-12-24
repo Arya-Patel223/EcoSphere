@@ -221,7 +221,7 @@ export default function OnboardingPage() {
               )}>
                 {i < step ? <Check className="h-4 w-4" /> : <s.icon className="h-4 w-4" />}
               </div>
-              <span className={cn('mt-1.5 hidden text-[10px] font-medium md:block', i === step ? 'text-foreground' : 'text-muted-foreground')}>
+              <span className={cn('mt-1.5 hidden text-xs font-medium md:block', i === step ? 'text-foreground' : 'text-muted-foreground')}>
                 {s.title}
               </span>
             </div>
@@ -310,13 +310,13 @@ export default function OnboardingPage() {
                         }} />
                         <div className="flex gap-2">
                           <div className="flex-1">
-                            <Label className="text-[10px]">Baseline</Label>
+                            <Label className="text-xs">Baseline</Label>
                             <Input type="number" value={goal.baseline} onChange={e => {
                               const next = [...goals]; next[i] = { ...next[i], baseline: Number(e.target.value) }; setGoals(next)
                             }} />
                           </div>
                           <div className="flex-1">
-                            <Label className="text-[10px]">Target</Label>
+                            <Label className="text-xs">Target</Label>
                             <Input type="number" value={goal.target} onChange={e => {
                               const next = [...goals]; next[i] = { ...next[i], target: Number(e.target.value) }; setGoals(next)
                             }} />

@@ -81,14 +81,14 @@ export function SmartInsights() {
           </div>
           <div>
             <h3 className="text-sm font-semibold">Today's Sustainability Brief</h3>
-            <p className="text-[11px] text-muted-foreground">AI-generated from live data · {confidence.score}% data coverage</p>
+            <p className="text-xs text-muted-foreground">AI-generated from live data · {confidence.score}% data coverage</p>
           </div>
         </div>
         <div className="flex items-center gap-2">
           <Button
             variant="ghost"
             size="sm"
-            className="h-7 text-[11px] text-muted-foreground hover:text-foreground"
+            className="h-7 text-xs text-muted-foreground hover:text-foreground"
             onClick={() => { refetch(); refreshContext() }}
             disabled={isFetching}
           >
@@ -98,7 +98,7 @@ export function SmartInsights() {
           <Button
             variant="ghost"
             size="sm"
-            className="h-7 text-[11px] text-primary hover:text-primary"
+            className="h-7 text-xs text-primary hover:text-primary"
             onClick={() => askAI('Provide a detailed analysis of today\'s sustainability insights. What are the key highlights, risks, and recommendations?')}
           >
             <Sparkles className="h-3 w-3 mr-1" />

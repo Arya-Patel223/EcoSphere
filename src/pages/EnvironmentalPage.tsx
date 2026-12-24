@@ -384,7 +384,7 @@ export default function EnvironmentalPage() {
                           </td>
                           <td className="px-4 py-3">
                             <div className="flex items-center gap-2">
-                              <div className="flex h-6 w-6 items-center justify-center rounded-md bg-primary/10 text-[10px] font-bold text-primary">
+                              <div className="flex h-6 w-6 items-center justify-center rounded-md bg-primary/10 text-xs font-bold text-primary">
                                 {(t.departments?.name || t.departments?.code || '?').slice(0, 3)}
                               </div>
                               <span className="font-medium text-sm">{t.departments?.name}</span>
@@ -405,7 +405,7 @@ export default function EnvironmentalPage() {
                           </td>
                           <td className="px-4 py-3 text-center">
                             <span className={cn(
-                              'text-[10px] rounded-full px-2 py-0.5 font-medium border',
+                              'text-xs rounded-full px-2 py-0.5 font-medium border',
                               t.calculation_mode === 'auto'
                                 ? 'bg-primary/10 text-primary border-primary/20'
                                 : 'bg-muted text-muted-foreground border-border'

@@ -332,7 +332,7 @@ export default function SignupPage() {
                       { label: 'ESG Focus', value: form.esgFocus },
                     ].map(item => (
                       <div key={item.label} className="rounded-lg border border-border/40 px-3 py-2">
-                        <p className="text-[10px] font-medium uppercase text-muted-foreground">{item.label}</p>
+                        <p className="text-xs font-medium uppercase text-muted-foreground">{item.label}</p>
                         <p className="mt-0.5 truncate text-sm font-medium">{item.value || '—'}</p>
                       </div>
                     ))}

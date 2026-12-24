@@ -170,7 +170,7 @@ export function CopilotPanel() {
                 </div>
                 <div>
                   <h2 className="text-sm font-bold">EcoSphere AI</h2>
-                  <p className="text-[10px] text-muted-foreground">Sustainability Copilot</p>
+                  <p className="text-xs text-muted-foreground">Sustainability Copilot</p>
                 </div>
               </div>
               <div className="flex items-center gap-1">
@@ -215,7 +215,7 @@ export function CopilotPanel() {
                     contextLoading ? 'bg-warning' : 'bg-success'
                   )} />
                 </span>
-                <span className="text-[10px] font-medium text-muted-foreground">
+                <span className="text-xs font-medium text-muted-foreground">
                   {contextLoading ? 'Loading context...' : 'Ready · Context Loaded'}
                 </span>
               </div>
@@ -223,7 +223,7 @@ export function CopilotPanel() {
                 {confidence && (
                   <div className="flex items-center gap-1">
                     <Gauge className="h-3 w-3 text-muted-foreground" />
-                    <span className="text-[10px] text-muted-foreground">{confidence.score}%</span>
+                    <span className="text-xs text-muted-foreground">{confidence.score}%</span>
                     <div className="h-1 w-10 rounded-full bg-muted overflow-hidden">
                       <div
                         className={cn(
@@ -235,7 +235,7 @@ export function CopilotPanel() {
                     </div>
                   </div>
                 )}
-                <span className="text-[10px] text-muted-foreground/50">· {pageLabel}</span>
+                <span className="text-xs text-muted-foreground/50">· {pageLabel}</span>
               </div>
             </div>
 
@@ -244,11 +244,11 @@ export function CopilotPanel() {
               <div className="flex items-center justify-between bg-primary/5 border-b border-primary/20 px-4 py-2">
                 <div className="flex items-center gap-2">
                   <Play className="h-3 w-3 text-primary animate-pulse" />
-                  <span className="text-[11px] font-medium text-primary">Demo Mode Active</span>
+                  <span className="text-xs font-medium text-primary">Demo Mode Active</span>
                 </div>
                 <button
                   onClick={() => setDemoMode(false)}
-                  className="text-[11px] text-muted-foreground hover:text-foreground"
+                  className="text-xs text-muted-foreground hover:text-foreground"
                 >
                   Stop
                 </button>
@@ -272,7 +272,7 @@ export function CopilotPanel() {
                   <div className="w-full space-y-1.5">
                     <div className="flex items-center gap-1.5 mb-2">
                       <Activity className="h-3 w-3 text-primary/60" />
-                      <span className="text-[10px] font-medium uppercase tracking-wider text-muted-foreground">Suggested prompts</span>
+                      <span className="text-xs font-medium uppercase tracking-wider text-muted-foreground">Suggested prompts</span>
                     </div>
                     <div className="grid grid-cols-1 gap-1.5">
                       {SUGGESTED_PROMPTS.map((p) => (
@@ -310,7 +310,7 @@ export function CopilotPanel() {
             {/* Ctrl+K hint */}
             <div className="flex items-center justify-center gap-1.5 pb-1">
               <Keyboard className="h-3 w-3 text-muted-foreground/40" />
-              <span className="text-[10px] text-muted-foreground/40">Press Ctrl+K for command palette</span>
+              <span className="text-xs text-muted-foreground/40">Press Ctrl+K for command palette</span>
             </div>
 
             {/* Input */}
@@ -339,7 +339,7 @@ export function CopilotPanel() {
               {messages.length > 0 && (
                 <button
                   onClick={clearChat}
-                  className="mt-2 text-[10px] text-muted-foreground/50 hover:text-muted-foreground transition-colors"
+                  className="mt-2 text-xs text-muted-foreground/50 hover:text-muted-foreground transition-colors"
                 >
                   Clear conversation
                 </button>

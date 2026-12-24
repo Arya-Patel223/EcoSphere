@@ -191,7 +191,7 @@ export default function SocialPage() {
           <TabsTrigger value="participation">
             Participations
             {pendingApprovals > 0 && (
-              <span className="ml-1.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-primary px-1 text-[10px] text-primary-foreground">
+              <span className="ml-1.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-primary px-1 text-xs text-primary-foreground">
                 {pendingApprovals}
               </span>
             )}

@@ -149,7 +149,7 @@ export default function ProfilePage() {
                   badge.earned ? 'border-primary/30 bg-primary/5' : 'border-border bg-muted/30 opacity-50 grayscale'
                 )}>
                   <span className="text-2xl">{badge.icon}</span>
-                  <span className="text-[10px] font-medium line-clamp-2">{badge.name}</span>
+                  <span className="text-xs font-medium line-clamp-2">{badge.name}</span>
                 </div>
               ))}
             </div>

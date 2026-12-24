@@ -132,7 +132,7 @@ export function ExecutiveReportButton() {
                   </div>
                   <div>
                     <h3 className="text-sm font-bold">Executive ESG Report</h3>
-                    <p className="text-[11px] text-muted-foreground">Board-ready summary</p>
+                    <p className="text-xs text-muted-foreground">Board-ready summary</p>
                   </div>
                 </div>
                 <Button size="icon" variant="ghost" className="h-8 w-8" onClick={() => setOpen(false)}>
@@ -143,20 +143,20 @@ export function ExecutiveReportButton() {
               {/* Export toolbar */}
               {report && !loading && (
                 <div className="flex items-center gap-2 border-b border-border px-5 py-2.5">
-                  <span className="text-[11px] font-medium text-muted-foreground mr-1">Export:</span>
-                  <Button size="sm" variant="outline" onClick={handleDownloadPDF} className="h-7 text-[11px]">
+                  <span className="text-xs font-medium text-muted-foreground mr-1">Export:</span>
+                  <Button size="sm" variant="outline" onClick={handleDownloadPDF} className="h-7 text-xs">
                     <FileText className="h-3 w-3 mr-1" /> PDF
                   </Button>
-                  <Button size="sm" variant="outline" onClick={handleDownloadDocx} className="h-7 text-[11px]">
+                  <Button size="sm" variant="outline" onClick={handleDownloadDocx} className="h-7 text-xs">
                     <FileSpreadsheet className="h-3 w-3 mr-1" /> DOCX
                   </Button>
-                  <Button size="sm" variant="outline" onClick={handleDownloadMarkdown} className="h-7 text-[11px]">
+                  <Button size="sm" variant="outline" onClick={handleDownloadMarkdown} className="h-7 text-xs">
                     <Download className="h-3 w-3 mr-1" /> Markdown
                   </Button>
-                  <Button size="sm" variant="outline" onClick={handleCopy} className="h-7 text-[11px]">
+                  <Button size="sm" variant="outline" onClick={handleCopy} className="h-7 text-xs">
                     <Copy className="h-3 w-3 mr-1" /> Copy
                   </Button>
-                  <Button size="sm" variant="outline" onClick={handleEmail} className="h-7 text-[11px]">
+                  <Button size="sm" variant="outline" onClick={handleEmail} className="h-7 text-xs">
                     <Mail className="h-3 w-3 mr-1" /> Email
                   </Button>
                 </div>

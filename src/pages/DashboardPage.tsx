@@ -378,7 +378,7 @@ export default function DashboardPage() {
                     {!isOverdue && <Progress value={progress} className="h-1.5" />}
                     {isOverdue && <div className="h-1.5 rounded-full bg-white/30" style={{ width: `${progress}%` }} />}
                   </div>
-                  <p className={cn('mt-1 text-[10px]', isOverdue ? 'text-alert font-medium' : 'text-muted-foreground')}>
+                  <p className={cn('mt-1 text-xs', isOverdue ? 'text-alert font-medium' : 'text-muted-foreground')}>
                     Target: {goal.target_value} · {isOverdue ? 'OVERDUE' : `Due ${new Date(goal.target_date).toLocaleDateString('en-US', { month: 'short', year: 'numeric' })}`}
                   </p>
                 </div>
@@ -416,11 +416,11 @@ export default function DashboardPage() {
                 </div>
                 <div className="flex-1 min-w-0">
                   <p className="text-xs font-medium line-clamp-1">{audit.title}</p>
-                  <p className="text-[10px] text-muted-foreground mt-0.5">
+                  <p className="text-xs text-muted-foreground mt-0.5">
                     {new Date(audit.scheduled_date).toLocaleDateString()} · {audit.auditor || 'Internal'}
                   </p>
                 </div>
-                <StatusBadge status={audit.status} className="text-[10px]" />
+                <StatusBadge status={audit.status} className="text-xs" />
               </div>
             ))}
           </div>
@@ -449,8 +449,8 @@ export default function DashboardPage() {
                 <div className="flex-1 min-w-0">
                   <p className="text-xs font-medium line-clamp-1">{challenge.title}</p>
                   <div className="flex items-center gap-2 mt-0.5">
-                    <span className="text-[10px] text-muted-foreground">{challenge.xp} XP</span>
-                    <StatusBadge status={challenge.difficulty} className="text-[10px]" />
+                    <span className="text-xs text-muted-foreground">{challenge.xp} XP</span>
+                    <StatusBadge status={challenge.difficulty} className="text-xs" />
                   </div>
                 </div>
               </div>

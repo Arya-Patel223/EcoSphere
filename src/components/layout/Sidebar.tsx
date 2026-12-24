@@ -100,7 +100,7 @@ export function Sidebar({ collapsed, onToggle }: SidebarProps) {
             </div>
             <div className="min-w-0">
               <p className="text-xs font-semibold text-sidebar-foreground/90 truncate">{orgName || 'My Organization'}</p>
-              <p className="text-[10px] text-sidebar-foreground/50 capitalize">{planLabel} · {profile?.role}</p>
+              <p className="text-xs text-sidebar-foreground/50 capitalize">{planLabel} · {profile?.role}</p>
             </div>
           </div>
         </div>
@@ -137,7 +137,7 @@ export function Sidebar({ collapsed, onToggle }: SidebarProps) {
                   )}
                 </AnimatePresence>
                 {item.name === 'Notifications' && !collapsed && (
-                  <Badge className="ml-auto h-4 min-w-4 px-1 text-[10px]" variant="default">3</Badge>
+                  <Badge className="ml-auto h-4 min-w-4 px-1 text-xs" variant="default">3</Badge>
                 )}
               </Link>
             )
@@ -201,7 +201,7 @@ export function Sidebar({ collapsed, onToggle }: SidebarProps) {
                 >
                   <div className="min-w-0">
                     <p className="text-xs font-semibold truncate">{profile?.full_name || 'User'}</p>
-                    <p className="text-[10px] text-sidebar-foreground/50 capitalize">{profile?.role}</p>
+                    <p className="text-xs text-sidebar-foreground/50 capitalize">{profile?.role}</p>
                   </div>
                   <ChevronDown className={cn('h-3.5 w-3.5 text-sidebar-foreground/50 transition-transform', profileOpen && 'rotate-180')} />
                 </motion.div>

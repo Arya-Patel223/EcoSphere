@@ -97,7 +97,7 @@ export function AICommandPalette() {
                 placeholder="Type a command or ask EcoSphere AI..."
                 className="border-0 bg-transparent p-0 focus-visible:ring-0 text-sm"
               />
-              <kbd className="text-[10px] text-muted-foreground border border-border rounded px-1.5 py-0.5">ESC</kbd>
+              <kbd className="text-xs text-muted-foreground border border-border rounded px-1.5 py-0.5">ESC</kbd>
             </div>
 
             {/* Results */}
@@ -126,7 +126,7 @@ export function AICommandPalette() {
                       <p className="text-xs text-muted-foreground">{cmd.description}</p>
                     </div>
                     {cmd.category === 'ai' && (
-                      <span className="text-[10px] font-medium text-primary bg-primary/10 px-2 py-0.5 rounded-full">AI</span>
+                      <span className="text-xs font-medium text-primary bg-primary/10 px-2 py-0.5 rounded-full">AI</span>
                     )}
                     <ArrowRight className={cn('h-3.5 w-3.5', i === selectedIndex ? 'text-primary' : 'text-muted-foreground/50')} />
                   </button>
@@ -135,7 +135,7 @@ export function AICommandPalette() {
             </div>
 
             {/* Footer */}
-            <div className="border-t border-border px-4 py-2 flex items-center justify-between text-[10px] text-muted-foreground">
+            <div className="border-t border-border px-4 py-2 flex items-center justify-between text-xs text-muted-foreground">
               <span>EcoSphere AI Command Center</span>
               <div className="flex items-center gap-3">
                 <span className="flex items-center gap-1"><kbd className="border border-border rounded px-1">↑↓</kbd> Navigate</span>

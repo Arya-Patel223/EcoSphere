@@ -87,7 +87,7 @@ export default function PricingPage() {
             <span className={cn('text-sm font-medium', billingCycle === 'yearly' ? 'text-foreground' : 'text-muted-foreground')}>
               Yearly
             </span>
-            <Badge className="bg-success/10 text-success border-success/20 text-[10px]">Save 20%</Badge>
+            <Badge className="bg-success/10 text-success border-success/20 text-xs">Save 20%</Badge>
           </div>
         </motion.div>
 
